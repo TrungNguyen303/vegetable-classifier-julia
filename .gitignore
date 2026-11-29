@@ -1,0 +1,7 @@
+data/
+models/
+*.bson
+results/*
+!results/training_history.csv
+.ipynb_checkpoints/
+.DS_Store
